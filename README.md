@@ -9,6 +9,13 @@ and estimated costs.
 card anywhere: OSRM demo server (routing), Open Charge Map (chargers),
 Open-Elevation (terrain), Nominatim (search), OpenStreetMap tiles (map).
 
+## Screenshots
+
+|                     Plan a trip                      |                   Compare plans                    |
+| :--------------------------------------------------: | :------------------------------------------------: |
+| ![Landing page](docs/screenshots/landing.png)         | ![Results page](docs/screenshots/results.png)      |
+| Vehicle picker, location autocomplete, battery slider | Plan cards, stop-by-stop itinerary, route map      |
+
 ## Structure
 
 ```
@@ -80,3 +87,13 @@ inventing chargers, and suggests a longer-range EV.
 - Out of scope for MVP (by design): live slot booking, multi-vehicle trips,
   offline mode, in-trip rerouting. Socket.IO is anticipated for a future
   "live trip" mode but not included.
+
+## Attribution
+
+Charging data © [Open Charge Map](https://openchargemap.org) contributors ·
+Routing © [OSRM](http://project-osrm.org) · Geocoding & map tiles ©
+[OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
+
+## License
+
+[MIT](LICENSE)
