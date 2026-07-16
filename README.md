@@ -96,4 +96,16 @@ Routing © [OSRM](http://project-osrm.org) · Geocoding & map tiles ©
 
 ## License
 
-[MIT](LICENSE)
+**© 2026 Mohith Balakumar. All rights reserved.**
+
+This source is published for portfolio and evaluation purposes only. It is
+**not** open source. No permission is granted to use, copy, modify, merge,
+publish, distribute, sublicense, or sell any part of this software, in whole
+or in part, without prior written permission from the copyright holder.
+
+Viewing and forking via GitHub's interface is permitted under GitHub's Terms
+of Service; that does not grant any licence to the code itself.
+
+Third-party data and services used by this project (OpenStreetMap, Open Charge
+Map, OSRM, Open-Elevation) remain under their own licences — see Attribution
+above.
