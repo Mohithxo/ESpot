@@ -1,0 +1,21 @@
+{
+  "name": "espot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "E spot — EV road trip planner for Indian intercity family trips",
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w api\" \"npm run dev -w web\"",
+    "dev:api": "npm run dev -w api",
+    "dev:web": "npm run dev -w web",
+    "seed": "npm run seed -w api",
+    "test": "npm run test -w api",
+    "build": "npm run build -w api && npm run build -w web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

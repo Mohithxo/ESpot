@@ -1,0 +1,17 @@
+# Optional local infra. The API degrades gracefully without both:
+#  - no MongoDB  -> vehicles served from the bundled seed data, trips not persisted
+#  - no Redis    -> in-process memory cache is used instead
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - espot-mongo:/data/db
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+volumes:
+  espot-mongo:
